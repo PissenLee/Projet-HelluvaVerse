@@ -1,0 +1,14 @@
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title> Les Vees </title>
+		<link href="PentaSansListeCSS.css" rel="stylesheet"/>
+	</head>
+	<body>
+		<div>
+		<img src="valentino.png" class ="perso"/>
+		<img src="velvette.png" class ="perso"/>
+		<img src="vox.png" class ="perso"/>
+		</div>
+	</body>
+</html>

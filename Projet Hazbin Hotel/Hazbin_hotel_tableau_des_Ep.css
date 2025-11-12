@@ -1,0 +1,130 @@
+.image_titre{
+	position: relative;
+	left : 22% ;
+}
+
+
+a { text-decoration : none ;
+	color : black ;
+
+	}
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Avenir, sans-serif;
+    
+}
+
+nav{
+    width: 100%;
+    margin: 0 auto;
+    background-color: black;
+    position: sticky;
+    top: 0px;
+    z-index: 1000;
+}
+
+nav ul{
+    list-style-type: none;
+}
+
+nav ul li{
+    float: left;
+    width: 23%;
+    text-align: center;
+    position: relative;
+}
+
+nav ul::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+
+nav a{
+    display: block;
+    text-decoration: none;
+    color: #A80404;
+    border-bottom: 2px solid transparent;
+    padding: 10px 0px;
+}
+
+nav a:hover{
+    color: red;
+    border-bottom: 2px solid #A80404;
+}
+
+.sous{
+    display: none;
+    box-shadow: 0px 1px 2px #A80404;
+    background-color: black;
+    position: fixed;
+    width: 23%;
+    
+}
+nav > ul li:hover .sous{
+    display: block;
+}
+.sous li{
+    float: none;
+    width: 100%;
+    text-align: left;
+}
+.sous a{
+    padding: 10px;
+    border-bottom: none;
+}
+.sous a:hover{
+    border-bottom: none;
+    background-color: RGBa(200,200,200,0.1);
+}
+.deroulant > a::after{
+    content:" ▼";
+    font-size: 16px;
+}
+
+.conteneur{
+  margin: 50px 20px;
+  height: 1000px;
+}
+
+body {
+        background-image: url("Fond_hazbin_hotel.png");
+	background-size: 100%,100%;
+	background-attachment: fixed;
+	color : #3E020D;
+	-webkit-text-stroke: 1px #fff;
+p{
+	width:65%;
+	position: relative;
+	text-align : justify;
+	color:white;
+	left:14%;
+}
+nav ul li a img{
+	position: relative;
+	width: 35%;
+	
+}
+.Penta{
+ 	width : 8% ;
+}
+table{
+	border-collapse : collapse;
+	width:86%;
+	position:relative;
+	left:7%;
+}
+tbody{
+	text-align : center;
+}
+.impair{
+  background-color:#3D072D;
+}
+.pair{
+  background-color:#840A60 ;
+}
+.nom_ep{
+	font-family: "Rock Salt", cursive;
+
+}
